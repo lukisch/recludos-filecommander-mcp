@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+### MCP Registry
+- Updated the parity-test comment: the registry marks `1.11.6` as `isLatest` (measured 2026-12-07).
+
 ### Hygiene & Governance (Pfad A - 2026-11-15)
 - **Community Health & Issue Templates (`CODE_OF_CONDUCT.md`, `.github/ISSUE_TEMPLATE/`):**
   - Added bilingual `CODE_OF_CONDUCT.md` (Contributor Covenant v2.1 DE/EN) and included it in `package.json` `"files"`.

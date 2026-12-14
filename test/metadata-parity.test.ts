@@ -65,7 +65,7 @@ describe('Metadata, Registry Manifest and Discoverability Parity', () => {
   });
 
   it('server.json description fits the MCP registry limit of 100 characters', () => {
-    // The registry rejects longer descriptions with HTTP 422; 1.11.5 and 1.11.6 never reached it because of this.
+    // The registry rejects longer descriptions with HTTP 422; 1.11.6 was marked isLatest on 2026-12-07.
     const server = JSON.parse(readFileSync(serverPath, 'utf-8'));
     expect(server.description.length).toBeLessThanOrEqual(100);
   });

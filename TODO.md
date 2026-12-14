@@ -76,9 +76,8 @@ standalone i18n checks, 323 in total.
       will fail. Decide whether to rebase it or drop its now-duplicated hunks.
 - [ ] The nine non-English/German README paragraphs carry the bare count without a measurement
       date. The dated form belongs in all eleven; it needs translating into the remaining nine.
-- [ ] `test/metadata-parity.test.ts` still comments that `1.11.5` and `1.11.6` never reached the
-      MCP registry. Measured on 2026-11-21: `1.11.6` is the registry's `isLatest` entry since
-      2026-11-13. Correct or date the comment.
+- [x] `test/metadata-parity.test.ts` comment corrected: official registry API measured on 2026-12-07 reports
+      `1.11.6` with `isLatest=true`; removed the stale claim that 1.11.5/1.11.6 never reached it.
 - [ ] Consider deriving the advertised test count from a measured source instead of a literal in
       three places; every round so far has had to chase it by hand.
 
